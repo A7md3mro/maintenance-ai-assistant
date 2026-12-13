@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11520.95
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatOwnData", "ChatOwnData\ChatOwnData.csproj", "{23780FF1-575B-C8EE-BC2B-E1D0C19C4E66}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{23780FF1-575B-C8EE-BC2B-E1D0C19C4E66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23780FF1-575B-C8EE-BC2B-E1D0C19C4E66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23780FF1-575B-C8EE-BC2B-E1D0C19C4E66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23780FF1-575B-C8EE-BC2B-E1D0C19C4E66}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {86F9E100-8CB1-4E86-9946-5E5D296B92AD}
+	EndGlobalSection
+EndGlobal
